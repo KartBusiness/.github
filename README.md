@@ -12,5 +12,6 @@ facilitate communication between businesses with clear relevant information.
 
 ## links
 
+- [cards](https://kartbusiness.com/)
 - [blog](https://kartbusiness.com/blog)
 
